@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discovery Lab — Groundwork</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:wght@600;700&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body><header id="top"></header><main><section><div class="wrap">
+<span class="tag">Step 2</span><h1 style="font-size:2.4rem">Customer discovery lab</h1>
+<p class="lead">Ask about recent behavior, not opinions. Check a question, then log what you saw separately from what you think it means.</p>
+<div class="two"><div class="card"><h3>Question checker</h3>
+<label for="q">Draft interview question</label><textarea id="q"></textarea>
+<p style="margin-top:12px"><span id="verdict" class="pill warn">Type a question</span></p><p id="tip" class="muted" style="margin-top:8px"></p>
+<p class="muted" style="margin-top:12px">Heuristic only; your judgment matters more.</p></div>
+<div class="card"><h3>Better question starters</h3><table><tr><td>&ldquo;Tell me about the last time&hellip;&rdquo;</td></tr><tr><td>&ldquo;What part took the longest?&rdquo;</td></tr><tr><td>&ldquo;What did you do to manage it?&rdquo;</td></tr><tr><td>&ldquo;How often does this happen?&rdquo;</td></tr><tr><td>Payer: &ldquo;How do you decide whether a new service is worth paying for?&rdquo;</td></tr></table></div></div>
+<div class="card" style="margin-top:20px"><h3>Interview log <small class="muted">(anonymous; get permission first)</small></h3>
+<div class="two"><div><label for="who">Role (e.g. student, operator)</label><input id="who"><label for="obs">Observation <small>what they said or did</small></label><textarea id="obs"></textarea></div>
+<div><label for="int">Our interpretation <small>what we think it means</small></label><textarea id="int"></textarea><label for="type">Evidence type</label><select id="type"><option>Real interview</option><option>Observation</option><option>Simulated (role-play)</option></select></div></div>
+<p style="margin-top:14px"><button class="btn" id="add">Add entry</button></p>
+<table style="margin-top:14px"><thead><tr><th>Role</th><th>Observation</th><th>Interpretation</th><th>Type</th><th></th></tr></thead><tbody id="log"></tbody></table></div>
+</div></section></main><footer id="foot"></footer><script src="js/core.js"></script><script src="js/discovery.js"></script></body></html>

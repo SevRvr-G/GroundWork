@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revenue TITLE Break-even — Groundwork</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:wght@600;700&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body><header id="top"></header><main><section><div class="wrap">
+<span class="tag">Step 4</span><h1 style="font-size:2.4rem">Revenue &amp; break-even</h1>
+<p class="lead">Contribution per customer = price &minus; variable cost. Break-even = fixed cost &divide; contribution, rounded up. Amounts are in pesos per month.</p>
+<div class="two"><div class="card">
+<label for="price">Monthly price per customer (&#8369;)</label><input type="number" id="price" min="0" placeholder="0">
+<label for="vc">Variable cost per customer (&#8369;)</label><input type="number" id="vc" min="0" placeholder="0">
+<label for="fx">Fixed monthly cost (&#8369;)</label><input type="number" id="fx" min="0" placeholder="0">
+<label for="cu">Paying customers</label><input type="number" id="cu" min="0" placeholder="0">
+<p class="muted" style="margin-top:12px">Excludes startup development, financing and taxes, so surplus is not net profit.</p></div>
+<div class="card"><table>
+<tr><td>Revenue</td><td class="out" id="rev"></td></tr><tr><td>Variable costs</td><td class="out" id="vtot"></td></tr>
+<tr><td>Operating surplus</td><td class="out" id="sur"></td></tr><tr><td>Contribution / customer</td><td class="out" id="con"></td></tr>
+<tr><td>Break-even customers</td><td class="out" id="be"></td></tr></table>
+<p id="msg" class="muted" style="margin-top:10px"></p></div></div>
+<div class="card" style="margin-top:20px"><h3>Surplus by number of customers</h3><canvas id="ch" width="900" height="260" aria-label="Chart of monthly surplus versus customers"></canvas></div>
+</div></section></main><footer id="foot"></footer><script src="js/core.js"></script><script src="js/finance.js"></script></body></html>

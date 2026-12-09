@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concept Studio — Groundwork</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header id="top"></header>
+<main><section style="padding-top:36px"><div class="wrap">
+<span class="tag">Step 1 &middot; Concept studio</span><h1 style="font-size:2.4rem">Build your one-page concept</h1>
+<p class="lead" style="margin-bottom:12px">Answer in plain words. Your concept writes itself on the right, and the coach nudges you when something is vague.</p>
+<div class="bar"><i id="prog"></i></div><p class="muted" id="pct" style="margin:6px 0 18px"></p>
+<div class="studio">
+<div class="forms">
+
+<div class="card step" id="s1"><div class="sh"><span class="badge">1</span><h3>Name your idea</h3></div>
+<label for="name">Business name</label><input id="name" data-f autocomplete="off"><p class="coach"></p></div>
+
+<div class="card step" id="s2"><div class="sh"><span class="badge">2</span><h3>The specific problem</h3></div>
+<label for="pc">Who is affected?</label><input id="pc" data-f placeholder="A specific group, not everyone">
+<label for="pp">What do they struggle with?</label><input id="pp" data-f>
+<label for="ps">When or where does it happen?</label><input id="ps" data-f>
+<label for="pe">What is the effect on them?</label><input id="pe" data-f><p class="coach"></p></div>
+
+<div class="card step" id="s3"><div class="sh"><span class="badge">3</span><h3>Users, payer and alternatives</h3></div>
+<label for="us">Who uses it?</label><input id="us" data-f>
+<label for="pay">Who pays? <small>The person using it may not be the one paying.</small></label><input id="pay" data-f>
+<label for="alt">What do they do today instead?</label><input id="alt" data-f><p class="coach"></p></div>
+
+<div class="card step" id="s4"><div class="sh"><span class="badge">4</span><h3>Solution and benefit</h3></div>
+<label for="sol">What does the solution do?</label><textarea id="sol" data-f></textarea>
+<label for="ben">What improves for the customer?</label><input id="ben" data-f><p class="coach"></p></div>
+
+<div class="card step" id="s5"><div class="sh"><span class="badge">5</span><h3>Value proposition</h3></div>
+<label for="vcu">For which customer?</label><input id="vcu" data-f> <button class="btn alt mini" id="reuse" type="button">Use who is affected</button>
+<label for="vso">Our solution is&hellip;</label><input id="vso" data-f>
+<label for="vou">It helps them&hellip;</label><input id="vou" data-f>
+<label for="vap">By means of&hellip;</label><input id="vap" data-f><p class="coach"></p></div>
+
+<div class="card step" id="s6"><div class="sh"><span class="badge">6</span><h3>Revenue and costs</h3></div>
+<label for="rm">Who pays, and what triggers payment?</label>
+<select id="rm" data-f><option value="">Choose a revenue model</option><option>Subscription</option><option>Service fee</option><option>Transaction fee</option><option>Licensing</option></select>
+<label for="rc">Major costs</label><textarea id="rc" data-f></textarea><p class="coach"></p></div>
+
+<div class="card step" id="s7"><div class="sh"><span class="badge">7</span><h3>Validation plan</h3></div>
+<label for="q1">Interview question 1</label><input id="q1" data-f>
+<label for="q2">Interview question 2</label><input id="q2" data-f>
+<label for="q3">Interview question 3</label><input id="q3" data-f>
+<label for="as">One testable assumption</label><input id="as" data-f><p class="coach"></p></div>
+
+<div class="card step" id="s8"><div class="sh"><span class="badge">8</span><h3>Sketch the main task</h3></div>
+<label for="sk">Describe the customer's main task, step by step</label><textarea id="sk" data-f></textarea><p class="coach"></p></div>
+</div>
+
+<aside class="paperwrap"><div class="paper" id="paper"></div>
+<p class="noprint" style="margin-top:12px"><button class="btn" onclick="print()">Print / save PDF</button> <button class="btn alt" id="clr">Clear all</button></p></aside>
+</div></div></section></main>
+<footer id="foot"></footer><script src="js/core.js"></script><script src="js/canvas.js"></script></body></html>
